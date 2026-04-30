@@ -82,7 +82,7 @@ API Gateway → Frontend → User sees response
 ## Folder Structure
 
 ```
-nova-ai-chatbot/
+ai-chatbot/
 │
 ├── index.html                  # Frontend chat UI (deployed to S3)
 │
@@ -96,10 +96,10 @@ nova-ai-chatbot/
 │       ├── 03-lambda-function.png   # placeholder
 │       ├── 04-bedrock-access.png    # placeholder
 │       ├── 05-api-gateway.png       # placeholder
-│       ├── 06-resource-policy.png   # placeholder
-│       ├── 07-s3-hosting.png        # placeholder
-│       ├── 08-hoppscotch-test.png   # placeholder
-│       └── 09-chat-ui.png           # placeholder
+│       ├── 
+│       ├── 06-s3-hosting.png        # placeholder
+│       ├── 07-hoppscotch-test.png   # placeholder
+│       └── 08-chat-ui.png           # placeholder
 │
 ├── README.md                   # This file
 ├── ARCHITECTURE.md             # Detailed architecture + flowchart
