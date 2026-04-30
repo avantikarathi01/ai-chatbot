@@ -1,4 +1,4 @@
-# Nova AI Chatbot — Resume Description
+# AI Chatbot — Resume Description
 
 ---
 
