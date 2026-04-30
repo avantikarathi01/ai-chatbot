@@ -1,4 +1,4 @@
-# ✨ Nova AI Chatbot — AWS Serverless AI Assistant
+# ✨  AI Chatbot — AWS Serverless AI Assistant
 
 > A fully serverless AI chatbot built on AWS using Lambda, Amazon Bedrock (Nova Lite), DynamoDB, API Gateway, and a static HTML frontend hosted on S3.
 
@@ -38,7 +38,7 @@
 
 ## Project Overview
 
-Nova AI is a serverless conversational AI chatbot that:
+ AI is a serverless conversational AI chatbot that:
 
 - Accepts user messages from a browser-based chat UI
 - Sends them to **Amazon Bedrock (Nova Lite model)** for AI-generated responses
@@ -159,7 +159,7 @@ The Lambda function needs permission to call Bedrock and DynamoDB.
    - `AmazonDynamoDBFullAccess`
    - `AmazonBedrockFullAccess`
    - `AWSLambdaBasicExecutionRole`
-5. Name the role: `nova-ai-lambda-role`
+5. Name the role: `ai-lambda-role`
 6. Click **Create Role**
 
 > 📸 Screenshot placeholder: `docs/screenshots/01-iam-role.png`
@@ -186,7 +186,7 @@ The Lambda function needs permission to call Bedrock and DynamoDB.
 1. Go to **Lambda → Functions → Create Function**
 2. Select **Author from scratch**
 3. Fill in:
-   - Function name: `nova-ai-chatbot`
+   - Function name: `ai-chatbot`
    - Runtime: **Python 3.12**
    - Architecture: x86_64
 4. Under **Permissions**, choose **Use an existing role** → select `nova-ai-lambda-role`
@@ -229,7 +229,7 @@ The Lambda function needs permission to call Bedrock and DynamoDB.
 2. Choose **REST API** → click **Build**
 3. Select **New API**
 4. Fill in:
-   - API name: `nova-ai-api`
+   - API name: `ai-api`
    - Endpoint Type: **Regional**
 5. Click **Create API**
 
@@ -245,7 +245,7 @@ The Lambda function needs permission to call Bedrock and DynamoDB.
 
 11. Select `/chat` resource → **Actions → Create Method → POST**
 12. Integration type: **Lambda Function**
-13. Lambda Function: `nova-ai-chatbot`
+13. Lambda Function: `ai-chatbot`
 14. Click **Save** → click **OK** on the permission popup
 
 **Enable CORS:**
@@ -307,7 +307,7 @@ This policy allows public access to your API endpoint.
 
 1. Go to **S3 → Create Bucket**
 2. Fill in:
-   - Bucket name: `nova-ai-frontend` (must be globally unique)
+   - Bucket name: `ai-frontend` (must be globally unique)
    - Region: `us-east-1`
 3. **Uncheck** "Block all public access" → confirm the warning
 4. Click **Create Bucket**
@@ -475,16 +475,7 @@ See [FUTURE_IMPROVEMENTS.md](FUTURE_IMPROVEMENTS.md) for full roadmap.
 
 See [RESUME.md](RESUME.md) for the full resume-ready write-up.
 
-> **Nova AI Chatbot** — Built a fully serverless AI chatbot on AWS using Lambda (Python), Amazon Bedrock (Nova Lite LLM), DynamoDB for persistent chat history, API Gateway REST API, and S3 static website hosting. Implemented session-based conversation memory, CORS-enabled API, and a responsive HTML/CSS/JS frontend. Reduced infrastructure cost to near-zero using AWS free tier serverless architecture.
+>  AI Chatbot** — Built a fully serverless AI chatbot on AWS using Lambda (Python), Amazon Bedrock (Nova Lite LLM), DynamoDB for persistent chat history, API Gateway REST API, and S3 static website hosting. Implemented session-based conversation memory, CORS-enabled API, and a responsive HTML/CSS/JS frontend. Reduced infrastructure cost to near-zero using AWS free tier serverless architecture.
 
 ---
 
-## Author
-
-**GitHub:** [Usa-122210](https://github.com/Usa-122210)
-
----
-
-## License
-
-MIT License — free to use, modify, and distribute.
